@@ -1,0 +1,53 @@
+# ===== Android Studio / IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# ===== Gradle =====
+.gradle/
+build/
+!gradle-wrapper.jar
+!**/src/**/build/
+!**/src/**/.gradle/
+
+# ===== Android =====
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+captures/
+.navigation/
+proguard/
+*.log
+
+# ===== LibGDX =====
+# Wygenerowane atlasy tekstur
+*.atlas
+# Tymczasowe pliki edytora map (Tiled)
+*.tmx.bak
+
+# ===== Keystore (NIGDY nie commitujemy!) =====
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# ===== System (Windows / macOS / Linux) =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
+.#*
+
+# ===== Inne =====
+*.tmp
+*.bak
+*.orig
